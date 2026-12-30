@@ -1,0 +1,8 @@
+{
+  "name": "spatial-sound-skill",
+  "description": "웹 3D 장면에 공간 소리를 넣는 Claude Code 스킬",
+  "owner": { "name": "닷커넥터(김진관)", "url": "https://github.com/tigerjk9" },
+  "plugins": [
+    { "name": "spatial-sound", "source": "./", "description": "웹 3D 장면에 공간 소리를 넣는 스킬" }
+  ]
+}

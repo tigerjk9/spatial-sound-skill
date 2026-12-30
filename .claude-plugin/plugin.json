@@ -1,0 +1,9 @@
+{
+  "name": "spatial-sound",
+  "version": "0.1.0",
+  "description": "웹 3D 장면에 공간 소리를 넣는 스킬. 음원 파일 없이 만들고, 거리와 방향에 따라 들리게 하고, 듣지 않고도 재서 확인한다.",
+  "author": { "name": "닷커넥터(김진관)", "url": "https://github.com/tigerjk9" },
+  "repository": "https://github.com/tigerjk9/spatial-sound-skill",
+  "license": "MIT",
+  "keywords": ["web-audio", "spatial-audio", "threejs", "sound", "3d"]
+}
