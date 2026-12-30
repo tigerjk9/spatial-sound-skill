@@ -8,7 +8,9 @@
 ![음원 파일 0개](https://img.shields.io/badge/%EC%9D%8C%EC%9B%90_%ED%8C%8C%EC%9D%BC-0%EA%B0%9C-0b7f78)
 [![라이선스 MIT](https://img.shields.io/badge/license-MIT-6366f1)](LICENSE)
 
-<img src="docs/ears.gif" width="720" alt="섬 위에 선 토끼 둘레로 화면이 돌고, 분수가 왼쪽에 보이면 아래 판의 점이 왼쪽으로, 오른쪽에 보이면 오른쪽으로 옮겨 간다">
+**[데모 바로 걷기](https://tigerjk9.github.io/spatial-sound-skill/demo/)**
+
+<a href="https://tigerjk9.github.io/spatial-sound-skill/demo/"><img src="docs/ears.gif" width="720" alt="섬 위에 선 토끼 둘레로 화면이 돌고, 분수가 왼쪽에 보이면 아래 판의 점이 왼쪽으로, 오른쪽에 보이면 오른쪽으로 옮겨 간다"></a>
 
 <sub>함께 들어 있는 데모 "귀로 걷는 섬"의 실제 화면<br>아래 점은 소리가 들리는 쪽과 크기입니다.<br>들리는 만큼 토끼의 귀가 자랍니다.</sub>
 
@@ -53,13 +55,17 @@ claude plugin install spatial-sound@spatial-sound-skill
 
 ## 데모 열어 보기
 
+[https://tigerjk9.github.io/spatial-sound-skill/demo/](https://tigerjk9.github.io/spatial-sound-skill/demo/)
+
+이어폰을 끼면 좌우가 또렷합니다. 땅을 누르면 걸어가고 끌면 둘러봅니다. 조개집에 들어가면 바깥 소리가 먹먹해집니다.
+
+내 컴퓨터에서 열려면 저장소를 받아 아래처럼 실행하고 `http://127.0.0.1:8790/demo/`로 들어갑니다.
+
 ```bash
 git clone https://github.com/tigerjk9/spatial-sound-skill.git
 cd spatial-sound-skill
 python -m http.server 8790
 ```
-
-브라우저에서 `http://127.0.0.1:8790/demo/`를 열고 이어폰을 끼면 좌우가 또렷합니다. 땅을 누르면 걸어가고 끌면 둘러봅니다. 조개집에 들어가면 바깥 소리가 먹먹해집니다.
 
 <img src="docs/island.png" width="720" alt="데모 첫 화면. 청록색 바다 위 섬에 분수, 조개집, 기차, 등대가 있고 왼쪽에 '귀로 걷는 섬'이라는 큰 제목이 있다">
 
